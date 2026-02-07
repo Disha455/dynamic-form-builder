@@ -117,9 +117,9 @@ Simple abstractions favored over over-engineering
 
 📎 Submission Links
 
-GitHub Repository: (add link here)
+GitHub Repository: (https://github.com/Disha455/dynamic-form-builder)
 
-Storybook Preview: (add deployed Storybook link here)
+Storybook Preview: (https://69874701e86c7557807d07c4-sysrkhehup.chromatic.com/?path=/story/form-builder-formrenderer--basic)
 
 🙏 Notes
 
